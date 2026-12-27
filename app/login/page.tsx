@@ -71,7 +71,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
       className={`${font.className} min-h-screen flex flex-col items-center justify-center bg-[#2447d8] px-6 py-12`}
     >
       <Link href="/" className="mb-10 text-4xl font-extrabold text-white">
-        NoteFlow
+       Miniso.
       </Link>
 
       <div className="relative w-full max-w-md">
