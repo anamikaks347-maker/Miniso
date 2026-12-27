@@ -82,7 +82,7 @@ export default function Notes() {
             <div className="mx-auto max-w-6xl">
 
                 <header className="flex items-center justify-between gap-4 text-white">
-                    <span className="text-3xl font-extrabold">NoteFlow</span>
+                    <span className="text-3xl font-extrabold">Miniso.</span>
                     <div className="flex items-center gap-4">
                         <span className="font-semibold">{session.data?.user?.name}</span>
                         <button
