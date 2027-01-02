@@ -29,7 +29,7 @@ export default function Home() {
       <div className="mx-auto grid w-full max-w-6xl items-center gap-16 lg:grid-cols-2">
         <section>
           <h1 className="text-6xl sm:text-8xl font-extrabold tracking-tight">
-            Miniso.
+          PinPad.
           </h1>
           <p className="mt-3 text-2xl sm:text-3xl font-semibold text-[#ffd84d]">
             Capture your ideas anytime, anywhere.
